@@ -1,0 +1,11 @@
+.handwrite {
+  stroke-dasharray: 1800;
+  stroke-dashoffset: 1800;
+  animation: write 3s ease-out forwards;
+}
+
+@keyframes write {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
